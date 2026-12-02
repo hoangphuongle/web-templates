@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lashora – Studio Nối Mi Thiết Kế &amp; Uốn Mi Keratin Cao Cấp</title>
+  <meta name="description" content="Lashora Lash Extension Studio – Nối mi thiết kế Classic, Hybrid, Volume và uốn mi phủ đen Keratin siêu nhẹ, bền đẹp tự nhiên tại TP.HCM.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HP Showcase Bar v2 -->
+  <div id="hp-bar" style="position:fixed;top:0;left:0;right:0;z-index:999999;background:rgba(10,10,12,.97);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07);display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Plus Jakarta Sans',sans-serif;font-size:13px;color:#fff;box-shadow:0 4px 30px rgba(0,0,0,.4);gap:12px">
+    <a href="../../index.html#templates" style="display:flex;align-items:center;gap:9px;text-decoration:none;color:#fff;flex-shrink:0">
+      <span style="width:8px;height:8px;border-radius:50%;background:#22c55e;display:inline-block;flex-shrink:0;animation:hpblink 2s infinite"></span>
+      <span style="font-weight:800;letter-spacing:-.02em;font-size:14px">Hoang Phuong<span style="color:#22c55e">.</span></span>
+    </a>
+    <span style="flex:1;text-align:center;color:#888;font-size:12px;display:none" id="hp-mid">Bạn đang xem demo · Thích mẫu này?</span>
+    <span style="display:flex;gap:8px;align-items:center;flex-shrink:0">
+      <a href="../../index.html#templates" id="hp-back" style="color:#aaa;text-decoration:none;font-size:12px;padding:6px 13px;border:1px solid rgba(255,255,255,.15);border-radius:999px;white-space:nowrap;transition:.2s">← Xem mẫu khác</a>
+      <a href="tel:0974100372" style="color:#ccc;text-decoration:none;font-size:12px;padding:6px 13px;border:1px solid rgba(255,255,255,.1);border-radius:999px;white-space:nowrap;display:none" id="hp-tel">0974 100 372</a>
+      <a href="https://t.me/lhoangphuong" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;background:#24A1DE;color:#fff;text-decoration:none;font-size:12px;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(36,161,222,.35)">Telegram</a>
+      <a href="https://zalo.me/0974100372" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;background:#0068ff;color:#fff;text-decoration:none;font-size:12px;font-weight:700;padding:8px 18px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 16px rgba(0,104,255,.35)">Zalo</a>
+    </span>
+  </div>
+  <div style="height:52px"></div>
+  <style>@keyframes hpblink{0%,100%{opacity:1}50%{opacity:.25}}@media(min-width:640px){#hp-mid{display:block!important}#hp-tel{display:inline-flex!important}}
+    @media(max-width:520px){#hp-bar{padding:0 10px!important;gap:6px!important}#hp-bar span:last-child{gap:5px!important}#hp-bar a{font-size:11px!important;padding:5px 9px!important}#hp-bar>a:first-child{padding:0!important;font-size:12px!important}}
+    @media(max-width:360px){#hp-bar>span:last-child>a:first-child{padding:5px 7px!important;font-size:10px!important}}@media(max-width:479px){#hp-back{padding:5px 8px!important;font-size:10.5px!important}#hp-bar{padding:0 8px!important;gap:5px!important}}</style>
+
+  <!-- MAIN PAGE SHELL -->
+  <div class="ls-page-shell" id="top">
+
+    <!-- ==========================================
+         SECTION 1: LAVENDER EDITORIAL HERO & GLASS NAVBAR
+         ========================================== -->
+    <section class="ls-hero">
+      <img src="img/hero-lash.jpg" alt="Lashora Studio nối mi thiết kế cao cấp" class="ls-hero-bg" loading="eager">
+      <div class="ls-hero-overlay"></div>
+
+      <!-- Top Translucent Header -->
+      <header class="ls-header">
+        <div class="ls-container ls-navbar">
+          <a href="#top" class="ls-brand">
+            <span class="ls-brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <path d="M3 13c4 3.5 14 3.5 18 0"/>
+                <path d="M6.5 14.5L4.5 18"/>
+                <path d="M10 15.6L9 19.5"/>
+                <path d="M14 15.6L15 19.5"/>
+                <path d="M17.5 14.5L19.5 18"/>
+              </svg>
+            </span>
+            <span class="ls-brand-txt">
+              <strong>Lashora</strong>
+              <small>LASH EXTENSION STUDIO</small>
+            </span>
+          </a>
+
+          <nav class="ls-nav-links" id="lsNavLinks">
+            <a href="#top" class="ls-nav-link is-active">Trang chủ</a>
+            <a href="#about" class="ls-nav-link">Giới thiệu</a>
+            <a href="#services" class="ls-nav-link">Dịch vụ</a>
+            <a href="#process" class="ls-nav-link">Quy trình</a>
+            <a href="#footer" class="ls-nav-link">Liên hệ</a>
+          </nav>
+
+          <div class="ls-nav-actions">
+            <button type="button" class="ls-btn-glass-top" data-open-modal="Đặt Lịch Nối Mi Thiết Kế Tại Lashora">
+              <span>Đặt Lịch Ngay</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="ls-burger" id="lsBurger" aria-label="Mở menu">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Hero Content Split -->
+      <div class="ls-container ls-hero-grid">
+        <!-- Left Column -->
+        <div class="ls-hero-left">
+          <div class="ls-hero-intro">
+            <span class="ls-hero-eyebrow">NỐI MI THIẾT KẾ CAO CẤP</span>
+            <p>
+              Tôn vinh vẻ đẹp tự nhiên của đôi mắt với từng sợi mi lụa siêu nhẹ, thiết kế riêng theo dáng mắt và bền đẹp dài lâu.
+            </p>
+          </div>
+
+          <div class="ls-hero-badges">
+            <div class="ls-stat-card-white">
+              <div class="ls-sc-top">
+                <span class="ls-sc-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2" stroke-linecap="round"><path d="M3 12c4 3 14 3 18 0"/><path d="M7 14l-1.5 3"/><path d="M12 14.8V18"/><path d="M17 14l1.5 3"/></svg>
+                </span>
+                <small>Khách hàng<br>hài lòng</small>
+              </div>
+              <strong>98%</strong>
+            </div>
+
+            <div class="ls-stat-card-glass">
+              <h3>Tự Nhiên &amp;<br>Bền Đẹp</h3>
+              <p>Siêu nhẹ, êm mắt và giữ form chuẩn thanh thoát.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="ls-hero-right">
+          <h1 class="ls-hero-title">
+            STUDIO NỐI MI<br>
+            THIẾT KẾ
+          </h1>
+          <p class="ls-hero-right-sub">
+            Nghệ thuật nối mi chuẩn quốc tế cho ánh nhìn cuốn hút và tự tin mỗi ngày.
+          </p>
+          <a href="#services" class="ls-hero-round-arr" aria-label="Xem dịch vụ nối mi">→</a>
+
+          <div class="ls-hero-pop-wrap">
+            <span class="ls-hero-pop-label">DỊCH VỤ PHỔ BIẾN</span>
+            <div class="ls-hero-pop-pills">
+              <button type="button" data-open-modal="Đặt Lịch Nối Mi Classic Tự Nhiên">Mi Classic</button>
+              <button type="button" data-open-modal="Đặt Lịch Nối Mi Hybrid Thiết Kế">Mi Hybrid</button>
+              <button type="button" data-open-modal="Đặt Lịch Nối Mi Volume Dày Mềm">Mi Volume</button>
+              <button type="button" data-open-modal="Đặt Lịch Uốn Mi Phủ Đen Keratin">Uốn Mi Keratin</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 2: CUSTOM LASHES EDITORIAL + 3 PHOTOS + 4 LAVENDER CARDS
+         ========================================== -->
+    <section class="ls-custom-sec" id="about">
+      <div class="ls-container">
+        <!-- Editorial Header Row -->
+        <div class="ls-ed-top">
+          <div class="ls-asterisk" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#856AD8" stroke-width="2.2" stroke-linecap="round">
+              <line x1="16" y1="3" x2="16" y2="29"/>
+              <line x1="3" y1="16" x2="29" y2="16"/>
+              <line x1="6.8" y1="6.8" x2="25.2" y2="25.2"/>
+              <line x1="25.2" y1="6.8" x2="6.8" y2="25.2"/>
+            </svg>
+          </div>
+
+          <div class="ls-ed-headline-wrap">
+            <h2 class="ls-ed-headline">
+              NỐI MI THIẾT KẾ<br>
+              TÔN VINH VẺ ĐẸP<br>
+              <span class="ls-lav">TỰ NHIÊN CỦA BẠN</span>
+            </h2>
+            <p class="ls-ed-desc">
+              Từ nét trong trẻo hàng ngày đến phong cách sắc sảo quyến rũ, chúng tôi đo vẽ dáng mi riêng biệt hòa hợp với từng đường nét gương mặt bạn.
+            </p>
+          </div>
+
+          <div class="ls-ed-side-tag">
+            <span>DỊCH VỤ<br>NỐI MI</span>
+          </div>
+        </div>
+
+        <!-- Middle Row: Explore Link + 3 Rounded Gallery Photos -->
+        <div class="ls-trio-row">
+          <div class="ls-trio-left">
+            <span>KHÁM PHÁ<br>DỊCH VỤ NỐI MI<br>TẠI LASHORA</span>
+            <a href="#looks" class="ls-circle-btn" aria-label="Khám phá dịch vụ">→</a>
+          </div>
+          <div class="ls-trio-photos">
+            <div class="ls-trio-img"><img src="img/gallery-eye.jpg" alt="Hàng mi nối thiết kế mềm mịn tự nhiên" loading="lazy"></div>
+            <div class="ls-trio-img"><img src="img/gallery-tools.jpg" alt="Dụng cụ nhíp nối mi và khay mi lụa cao cấp" loading="lazy"></div>
+            <div class="ls-trio-img"><img src="img/gallery-apply.jpg" alt="Quy trình gắn từng sợi mi tỉ mỉ nhẹ nhàng" loading="lazy"></div>
+          </div>
+        </div>
+
+        <!-- Centered Sub-Headline + 4 Lavender Service Cards -->
+        <div class="ls-occasion-head" id="services">
+          <h2 class="ls-occ-title">
+            HÀNG MI CUỐN HÚT<br>
+            CHO <span class="ls-lav">MỌI KHOẢNH KHẮC</span>
+          </h2>
+          <p>Dù bạn yêu thích vẻ đẹp thanh thoát tự nhiên hay ánh nhìn dày cong quyến rũ, nghệ nhân Lashora luôn thiết kế bộ mi hoàn hảo dành riêng cho bạn.</p>
+        </div>
+
+        <div class="ls-purple-grid">
+          <article class="ls-purple-card" data-open-modal="Đặt Lịch Nối Mi Classic Tự Nhiên">
+            <div class="ls-pc-head">
+              <span class="ls-pc-svg" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 13c4 3 14 3 18 0"/><path d="M7 14.5L5.5 18"/><path d="M12 15.5V19"/><path d="M17 14.5L18.5 18"/></svg>
+              </span>
+              <span class="ls-pc-arr" aria-hidden="true">→</span>
+            </div>
+            <h3>Nối Mi Classic<br>Tự Nhiên</h3>
+            <p>Kỹ thuật 1-1 tinh tế, nhẹ tênh cho vẻ đẹp trong trẻo mỗi ngày.</p>
+          </article>
+
+          <article class="ls-purple-card" data-open-modal="Đặt Lịch Nối Mi Hybrid Thiết Kế">
+            <div class="ls-pc-head">
+              <span class="ls-pc-svg" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 13c4 3 14 3 18 0"/><path d="M6 14l-2 3.5"/><path d="M9.5 15l-1 4"/><path d="M14.5 15l1 4"/><path d="M18 14l2 3.5"/></svg>
+              </span>
+              <span class="ls-pc-arr" aria-hidden="true">→</span>
+            </div>
+            <h3>Nối Mi Hybrid<br>Thiết Kế</h3>
+            <p>Sự hòa quyện hoàn hảo giữa nét tự nhiên và độ dày điểm nhấn.</p>
+          </article>
+
+          <article class="ls-purple-card" data-open-modal="Đặt Lịch Nối Mi Volume Dày Mềm">
+            <div class="ls-pc-head">
+              <span class="ls-pc-svg" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 12.5c4 3.2 14 3.2 18 0"/><path d="M5 13.5l-2 4"/><path d="M8.5 15l-1 4"/><path d="M12 15.5V20"/><path d="M15.5 15l1 4"/><path d="M19 13.5l2 4"/></svg>
+              </span>
+              <span class="ls-pc-arr" aria-hidden="true">→</span>
+            </div>
+            <h3>Nối Mi Volume<br>Dày Quyến Rũ</h3>
+            <p>Tạo fan mi siêu mảnh bồng bềnh cho đôi mắt sâu và nổi bật.</p>
+          </article>
+
+          <article class="ls-purple-card" data-open-modal="Đặt Lịch Uốn Mi Keratin &amp; Phủ Đen">
+            <div class="ls-pc-head">
+              <span class="ls-pc-svg" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3l1.8 4.8L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.7L12 3z"/><path d="M19 16l.8 2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-1L19 16z"/></svg>
+              </span>
+              <span class="ls-pc-arr" aria-hidden="true">→</span>
+            </div>
+            <h3>Uốn Mi Keratin<br>&amp; Phủ Đen</h3>
+            <p>Nâng cong, dưỡng ẩm và phủ đen mi thật tự nhiên không cần nối.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 3: WHY CHOOSE LASHORA (4 FEATURE CARDS)
+         ========================================== -->
+    <section class="ls-why-sec">
+      <div class="ls-container">
+        <div class="ls-split-head">
+          <div>
+            <span class="ls-eyebrow-line">VÌ SAO CHỌN LASHORA</span>
+            <h2 class="ls-sec-title">
+              Studio Nối Mi<br>
+              Bạn Luôn <span class="ls-lav">Tin Tưởng</span>
+            </h2>
+          </div>
+          <p class="ls-split-desc">
+            Kỹ thuật nối mi chuẩn xác, sản phẩm nhập khẩu an toàn cùng quy trình chăm sóc riêng biệt giúp bạn sở hữu hàng mi đẹp bền lâu mà không gây nặng mắt.
+          </p>
+        </div>
+
+        <div class="ls-why-grid">
+          <article class="ls-why-card" data-open-modal="Đặt Lịch Nối Mi Cùng Chuyên Viên Lashora">
+            <span class="ls-why-ico" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <h3>Kỹ Thuật Viên<br>Chứng Chỉ Quốc Tế</h3>
+            <p>Đội ngũ chuyên viên được đào tạo bài bản, tỉ mỉ trong từng mối nối an toàn cho nang mi thật.</p>
+            <span class="ls-card-mini-arr" aria-hidden="true">→</span>
+          </article>
+
+          <article class="ls-why-card" data-open-modal="Tư Vấn Chất Liệu Mi Lụa &amp; Keo An Toàn">
+            <span class="ls-why-ico" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </span>
+            <h3>Mi Lụa &amp; Keo<br>Nhập Khẩu Cao Cấp</h3>
+            <p>Sử dụng mi tơ siêu nhẹ và keo ít cay đạt chuẩn kiểm định da liễu, dịu nhẹ cho mắt nhạy cảm.</p>
+            <span class="ls-card-mini-arr" aria-hidden="true">→</span>
+          </article>
+
+          <article class="ls-why-card" data-open-modal="Đặt Lịch Dặm Mi &amp; Chăm Sóc Định Kỳ">
+            <span class="ls-why-ico" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+            </span>
+            <h3>Giữ Form Bền Đẹp<br>Từ 4 – 6 Tuần</h3>
+            <p>Độ bám vượt trội, giữ nếp cong đều tự nhiên và bảo hành dặm mi miễn phí trong 7 ngày đầu.</p>
+            <span class="ls-card-mini-arr" aria-hidden="true">→</span>
+          </article>
+
+          <article class="ls-why-card" data-open-modal="Đặt Lịch Thiết Kế Dáng Mi Theo Khuôn Mắt">
+            <span class="ls-why-ico" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </span>
+            <h3>Thiết Kế Dáng Mi<br>Cá Nhân Hóa</h3>
+            <p>Đo tỉ lệ mắt thực tế để chọn độ cong C/CC/D và độ dài phù hợp nhất với phong cách của bạn.</p>
+            <span class="ls-card-mini-arr" aria-hidden="true">→</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4: FULL-WIDTH LAVENDER CTA BANNER
+         ========================================== -->
+    <section class="ls-cta-sec">
+      <div class="ls-container">
+        <div class="ls-cta-banner">
+          <div class="ls-cta-photo">
+            <img src="img/gallery-eye.jpg" alt="Cận cảnh hàng mi nối mềm mượt Lashora" loading="lazy">
+          </div>
+          <div class="ls-cta-copy">
+            <span class="ls-cta-eyebrow">SẴN SÀNG NÂNG TẦM ÁNH NHÌN?</span>
+            <h2>Đặt Lịch Hẹn<br>Ngay Hôm Nay</h2>
+            <p>Trải nghiệm dịch vụ nối mi thiết kế riêng biệt, siêu nhẹ mắt và tôn lên nét rạng rỡ tự nhiên của bạn.</p>
+            <button type="button" class="ls-btn-white-pill" data-open-modal="Đặt Lịch Nối Mi Ưu Đãi Thành Viên Mới">
+              <span>Đặt Lịch Ngay</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 5: FIND YOUR PERFECT LASH LOOK (4 STYLE CARDS)
+         ========================================== -->
+    <section class="ls-looks-sec" id="looks">
+      <div class="ls-container">
+        <div class="ls-looks-head">
+          <div>
+            <span class="ls-eyebrow-line">BẢNG DÁNG MI NỔI BẬT</span>
+            <h2 class="ls-sec-title">
+              Chọn Dáng Mi<br>
+              <span class="ls-lav">Hoàn Hảo Cho Bạn</span>
+            </h2>
+          </div>
+          <p class="ls-looks-sub">
+            Từ thanh thoát nhẹ nhàng đến sắc sảo thu hút, khám phá 4 phong cách mi được yêu thích nhất tại Lashora Studio.
+          </p>
+          <div class="ls-nav-pair">
+            <button type="button" class="ls-circle-btn" id="lsLookPrev" aria-label="Dáng mi trước">←</button>
+            <button type="button" class="ls-circle-btn is-active" id="lsLookNext" aria-label="Dáng mi tiếp theo">→</button>
+          </div>
+        </div>
+
+        <div class="ls-looks-grid" id="lsLooksGrid">
+          <article class="ls-look-card is-active">
+            <div class="ls-look-img">
+              <img src="img/look-classic.jpg" alt="Nối mi Classic tự nhiên" loading="lazy">
+            </div>
+            <div class="ls-look-body">
+              <h3>Mi Classic Tự Nhiên</h3>
+              <p>Hàng mi thanh mảnh, nhẹ nhàng giúp đôi mắt to tròn trong trẻo như mi thật.</p>
+              <div class="ls-look-meta">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+                <span>60–75 phút · 350.000đ</span>
+              </div>
+              <button type="button" class="ls-btn-purple-sm" data-open-modal="Đặt Lịch Mi Classic Tự Nhiên (350.000đ)">Đặt Lịch →</button>
+            </div>
+          </article>
+
+          <article class="ls-look-card">
+            <div class="ls-look-img">
+              <img src="img/look-hybrid.jpg" alt="Nối mi Hybrid thiết kế" loading="lazy">
+            </div>
+            <div class="ls-look-body">
+              <h3>Mi Hybrid Thiết Kế</h3>
+              <p>Kết hợp sợi Classic và fan mỏng tạo hiệu ứng thưa dày tự nhiên đầy cuốn hút.</p>
+              <div class="ls-look-meta">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+                <span>75–90 phút · 450.000đ</span>
+              </div>
+              <button type="button" class="ls-btn-purple-sm" data-open-modal="Đặt Lịch Mi Hybrid Thiết Kế (450.000đ)">Đặt Lịch →</button>
+            </div>
+          </article>
+
+          <article class="ls-look-card">
+            <div class="ls-look-img">
+              <img src="img/look-volume.jpg" alt="Nối mi Volume dày mềm" loading="lazy">
+            </div>
+            <div class="ls-look-body">
+              <h3>Mi Volume Bồng Bềnh</h3>
+              <p>Hàng mi dày mịn, sắc nét mang lại vẻ quyến rũ sang trọng cho mọi bữa tiệc.</p>
+              <div class="ls-look-meta">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+                <span>90–120 phút · 550.000đ</span>
+              </div>
+              <button type="button" class="ls-btn-purple-sm" data-open-modal="Đặt Lịch Mi Volume Bồng Bềnh (550.000đ)">Đặt Lịch →</button>
+            </div>
+          </article>
+
+          <article class="ls-look-card">
+            <div class="ls-look-img">
+              <img src="img/look-lift.jpg" alt="Uốn mi Keratin phủ đen" loading="lazy">
+            </div>
+            <div class="ls-look-body">
+              <h3>Uốn Mi &amp; Phủ Đen</h3>
+              <p>Nâng cong gốc mi kết hợp dưỡng Keratin và phủ đen bóng mượt tự nhiên.</p>
+              <div class="ls-look-meta">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+                <span>45–60 phút · 290.000đ</span>
+              </div>
+              <button type="button" class="ls-btn-purple-sm" data-open-modal="Đặt Lịch Uốn Mi Keratin &amp; Phủ Đen (290.000đ)">Đặt Lịch →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 6: 5-STEP ORBITAL LASH EXTENSION PROCESS
+         ========================================== -->
+    <section class="ls-process-sec" id="process">
+      <div class="ls-container">
+        <div class="ls-proc-head">
+          <div>
+            <span class="ls-eyebrow-line">QUY TRÌNH CHUẨN STUDIO</span>
+            <h2 class="ls-sec-title">
+              Quy Trình Nối Mi<br>
+              <span class="ls-lav">5 Bước Tỉ Mỉ</span>
+            </h2>
+          </div>
+          <span class="ls-proc-stamp">LASHORA<br>STUDIO</span>
+        </div>
+
+        <!-- 5-Step Radial Diagram -->
+        <div class="ls-process-diagram">
+          <div class="ls-proc-col">
+            <div class="ls-step-item">
+              <span class="ls-step-num">01</span>
+              <h3>Tư Vấn Dáng Mắt</h3>
+              <p>Kiểm tra tình trạng mi thật, lắng nghe phong cách và chọn dáng mi phù hợp.</p>
+            </div>
+            <div class="ls-step-item">
+              <span class="ls-step-num">03</span>
+              <h3>Nối Từng Sợi Chuẩn Xác</h3>
+              <p>Gắn từng sợi mi cách chân da 0.5mm không cộm ngứa, không dính bết.</p>
+            </div>
+            <div class="ls-step-item">
+              <span class="ls-step-num">05</span>
+              <h3>Hướng Dẫn Chăm Sóc</h3>
+              <p>Tặng chổi chải mi và hướng dẫn vệ sinh giúp giữ dáng mi bền đến 6 tuần.</p>
+            </div>
+          </div>
+
+          <div class="ls-proc-center">
+            <div class="ls-proc-ring">
+              <img src="img/process-eye.jpg" alt="Quy trình nối từng sợi mi chuẩn xác tại Lashora" loading="lazy">
+            </div>
+          </div>
+
+          <div class="ls-proc-col ls-proc-col-right">
+            <div class="ls-step-item">
+              <span class="ls-step-num">02</span>
+              <h3>Thiết Kế Sơ Đồ Mi</h3>
+              <p>Phân chia tỷ lệ độ dài và độ cong hài hòa với khuôn mắt và hàng chân mày.</p>
+            </div>
+            <div class="ls-step-item">
+              <span class="ls-step-num">04</span>
+              <h3>Kiểm Tra &amp; Dưỡng Mi</h3>
+              <p>Sấy khô keo chuẩn độ ẩm, kiểm tra từng sợi mi mềm mượt và nhẹ mắt tuyệt đối.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom 4 Trust Items Strip -->
+        <div class="ls-trust-bar">
+          <div class="ls-trust-item">
+            <span class="ls-trust-ico" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </span>
+            <span>Vệ Sinh &amp; Vô Trùng Tuyệt Đối</span>
+          </div>
+          <div class="ls-trust-item">
+            <span class="ls-trust-ico" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7l3-7z"/></svg>
+            </span>
+            <span>Mi Lụa Tơ Cao Cấp</span>
+          </div>
+          <div class="ls-trust-item">
+            <span class="ls-trust-ico" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+            </span>
+            <span>Giữ Dáng Bền Đẹp Lâu</span>
+          </div>
+          <div class="ls-trust-item">
+            <span class="ls-trust-ico" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </span>
+            <span>Êm Ái &amp; Tự Nhiên Như Thật</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 7: CLIENT EXPERIENCE (01/02 + MINI CALENDAR WIDGET)
+         ========================================== -->
+    <section class="ls-exp-sec">
+      <div class="ls-container">
+        <div class="ls-index-row">
+          <span class="ls-eyebrow-line">TRẢI NGHIỆM KHÁCH HÀNG</span>
+          <span class="ls-index-num">01 / 02</span>
+        </div>
+
+        <div class="ls-exp-grid">
+          <!-- Left Client Portrait + Rating -->
+          <div class="ls-exp-left">
+            <div class="ls-client-card">
+              <img src="img/client-portrait.jpg" alt="Khách hàng hài lòng tại Lashora Studio" loading="lazy">
+              <div class="ls-client-shade"></div>
+              <p class="ls-client-quote" id="lsClientQuote">“Hàng mi dày mềm, sắc nét mà vẫn giữ trọn nét tự nhiên cực kỳ êm mắt.”</p>
+            </div>
+            <div class="ls-rating-row">
+              <strong>★ 5.0</strong>
+              <span>Đánh Giá Khách Hàng</span>
+            </div>
+          </div>
+
+          <!-- Right Editorial Quote + Studio Photo + Interactive Mini Calendar -->
+          <div class="ls-exp-right">
+            <h2 class="ls-exp-heading">
+              “Trải nghiệm nối mi cá nhân hóa giúp tôn lên <span class="ls-lav">vẻ đẹp tự nhiên</span> và sự tự tin của bạn.”
+            </h2>
+
+            <div class="ls-exp-bottom">
+              <div class="ls-studio-photo">
+                <img src="img/studio-room.jpg" alt="Không gian phòng nối mi thư giãn tại Lashora" loading="lazy">
+              </div>
+
+              <div class="ls-cal-stack">
+                <div class="ls-cal-top-cta">
+                  <p>Cùng hàng trăm khách hàng tin chọn chăm sóc mi tại Lashora mỗi tháng.</p>
+                  <button type="button" class="ls-btn-purple-sm" data-open-modal="Đặt Lịch Hẹn Nối Mi Tại Lashora Studio">Đặt Lịch Ngay →</button>
+                </div>
+
+                <div class="ls-cal-widget">
+                  <div class="ls-cal-head">
+                    <div>
+                      <small>LỊCH HẸN TRỐNG GẦN NHẤT</small>
+                      <strong id="lsCalDisplay">16 Thg 12</strong>
+                    </div>
+                    <button type="button" class="ls-cal-ico" data-open-modal="Chọn Khung Giờ Nối Mi Tại Lashora" aria-label="Đặt ngày này">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    </button>
+                  </div>
+                  <div class="ls-cal-days" id="lsCalDays">
+                    <button type="button" data-day="14 Thg 12"><span>T2</span><b>14</b></button>
+                    <button type="button" data-day="15 Thg 12"><span>T3</span><b>15</b></button>
+                    <button type="button" class="is-active" data-day="16 Thg 12"><span>T4</span><b>16</b></button>
+                    <button type="button" data-day="17 Thg 12"><span>T5</span><b>17</b></button>
+                    <button type="button" data-day="18 Thg 12"><span>T6</span><b>18</b></button>
+                    <button type="button" data-day="19 Thg 12"><span>T7</span><b>19</b></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 8: EXPERT CARE & LEAD LASH ARTIST (02/02)
+         ========================================== -->
+    <section class="ls-artist-sec">
+      <div class="ls-container">
+        <div class="ls-index-row">
+          <span class="ls-eyebrow-line">CHĂM SÓC CHUYÊN SÂU</span>
+          <span class="ls-index-num">02 / 02</span>
+        </div>
+
+        <div class="ls-artist-grid">
+          <!-- Left: Heading + 6 Chips + Lead Artist Card -->
+          <div class="ls-artist-left">
+            <h2 class="ls-sec-title">
+              Chăm Sóc Mi Chuyên Nghiệp<br>
+              Cho <span class="ls-lav">Vẻ Đẹp Bền Lâu</span>
+            </h2>
+
+            <div class="ls-chips-wrap">
+              <span>Nối Mi Thiết Kế</span>
+              <span>Uốn Mi Keratin</span>
+              <span>Dưỡng Mi Phục Hồi</span>
+              <span>Đo Vẽ Dáng Mắt</span>
+              <span>Keo Chuẩn Y Tế</span>
+              <span>Mi Tơ Siêu Nhẹ</span>
+            </div>
+
+            <div class="ls-artist-card">
+              <div class="ls-artist-photo">
+                <img src="img/artist-portrait.jpg" alt="Master Minh Thư – Chuyên gia thiết kế mi Lashora" loading="lazy">
+                <div class="ls-artist-badge">
+                  <strong>Minh Thư</strong>
+                  <small>Master Lash Artist</small>
+                </div>
+              </div>
+
+              <div class="ls-artist-bio">
+                <h3>Master Minh Thư</h3>
+                <span class="ls-artist-role">Trưởng Bộ Phận Thiết Kế Mi</span>
+                <div class="ls-artist-star">★ 5.0 · 5+ năm kinh nghiệm</div>
+                <p>
+                  “Tôi luôn tâm huyết tạo nên những bộ mi tinh tế giúp tôn lên vẻ đẹp tự nhiên của từng khuôn mắt mà vẫn bảo vệ tối đa sức khỏe hàng mi thật.”
+                </p>
+                <button type="button" class="ls-btn-purple-sm" data-open-modal="Đặt Lịch Riêng Với Master Minh Thư">Đặt Lịch Ngay →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Macro Eye Visual + Frosted 3-Stat Dock -->
+          <div class="ls-artist-right">
+            <img src="img/look-hybrid.jpg" alt="Cận cảnh hàng mi thiết kế chuẩn tự nhiên tại Lashora" loading="lazy">
+            <div class="ls-macro-stats">
+              <div>
+                <strong>1,800+</strong>
+                <span>Khách Hài Lòng</span>
+              </div>
+              <div>
+                <strong>98%</strong>
+                <span>Tỷ Lệ Quay Lại</span>
+              </div>
+              <div>
+                <strong>5+</strong>
+                <span>Năm Kinh Nghiệm</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 9: CLEAN WHITE & LAVENDER FOOTER + NEWSLETTER BAR
+         ========================================== -->
+    <footer class="ls-footer" id="footer">
+      <div class="ls-container">
+        <div class="ls-footer-grid">
+          <div class="ls-footer-brand">
+            <a href="#top" class="ls-brand ls-brand-dark">
+              <span class="ls-brand-mark" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="1.8" stroke-linecap="round">
+                  <path d="M3 13c4 3.5 14 3.5 18 0"/>
+                  <path d="M6.5 14.5L4.5 18"/>
+                  <path d="M10 15.6L9 19.5"/>
+                  <path d="M14 15.6L15 19.5"/>
+                  <path d="M17.5 14.5L19.5 18"/>
+                </svg>
+              </span>
+              <span class="ls-brand-txt">
+                <strong>Lashora</strong>
+                <small>LASH EXTENSION STUDIO</small>
+              </span>
+            </a>
+            <p>Nối mi thiết kế cao cấp, uốn mi Keratin và chăm sóc mi chuyên sâu cho vẻ đẹp tự nhiên dài lâu.</p>
+            <div class="ls-socials">
+              <a href="https://zalo.me/0974100372" target="_blank" rel="noopener" aria-label="Zalo">Z</a>
+              <a href="https://t.me/lhoangphuong" target="_blank" rel="noopener" aria-label="Telegram">T</a>
+              <a href="tel:0974100372" aria-label="Gọi điện">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="ls-footer-col">
+            <h4>Liên Kết Nhanh</h4>
+            <ul>
+              <li><a href="#top">Trang chủ</a></li>
+              <li><a href="#about">Giới thiệu</a></li>
+              <li><a href="#services">Dịch vụ</a></li>
+              <li><a href="#looks">Bảng dáng mi</a></li>
+              <li><a href="#process">Quy trình</a></li>
+            </ul>
+          </div>
+
+          <div class="ls-footer-col">
+            <h4>Dịch Vụ Nổi Bật</h4>
+            <ul>
+              <li><a href="#looks">Nối Mi Classic</a></li>
+              <li><a href="#looks">Nối Mi Hybrid</a></li>
+              <li><a href="#looks">Nối Mi Volume</a></li>
+              <li><a href="#looks">Uốn Mi Phủ Đen</a></li>
+              <li><a href="#looks">Tháo &amp; Dưỡng Mi</a></li>
+            </ul>
+          </div>
+
+          <div class="ls-footer-col">
+            <h4>Liên Hệ Studio</h4>
+            <ul>
+              <li>86 Thảo Điền, TP. Thủ Đức, TP.HCM</li>
+              <li><a href="tel:0974100372">0974 100 372</a></li>
+              <li><a href="https://zalo.me/0974100372" target="_blank" rel="noopener">Zalo: 0974 100 372</a></li>
+              <li>Thứ 2 – Chủ Nhật: 09:00 – 20:00</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Soft Lavender Newsletter Strip -->
+        <div class="ls-newsletter-bar">
+          <div class="ls-nl-left">
+            <span class="ls-nl-ico" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7D61D4" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <div>
+              <strong>Nhận Ưu Đãi Mới Nhất</strong>
+              <small>Cập nhật bí quyết chăm sóc mi và voucher giảm 15% hàng tháng.</small>
+            </div>
+          </div>
+
+          <form class="ls-nl-form" id="lsNewsletterForm">
+            <input type="email" placeholder="Nhập địa chỉ email của bạn..." required aria-label="Email của bạn">
+            <button type="submit" class="ls-btn-purple-sm">Đăng Ký →</button>
+          </form>
+        </div>
+
+        <div class="ls-footer-copy">
+          <span>© 2026 Lashora Lash Extension Studio. All rights reserved · Crafted by Hoang Phuong</span>
+          <div class="ls-footer-legal">
+            <a href="../../index.html#templates">← Kho Giao Diện Mẫu</a>
+            <a href="https://zalo.me/0974100372" target="_blank" rel="noopener">Zalo Tư Vấn</a>
+            <a href="https://t.me/lhoangphuong" target="_blank" rel="noopener">Telegram</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ==========================================
+       LASH APPOINTMENT BOOKING MODAL
+       ========================================== -->
+  <div class="ls-modal-backdrop" id="lsModal" aria-hidden="true">
+    <div class="ls-modal-card" role="dialog" aria-modal="true" aria-labelledby="lsModalTitle">
+      <button type="button" class="ls-modal-close" id="lsModalClose" aria-label="Đóng">✕</button>
+      <span class="ls-modal-badge">LASHORA STUDIO · ĐẶT LỊCH NỐI MI</span>
+      <h3 id="lsModalTitle">Đặt Lịch Nối Mi Thiết Kế</h3>
+      <p class="ls-modal-sub">Chọn kiểu mi và ngày dự kiến để chuyên viên Lashora xác nhận giữ chỗ riêng cho bạn qua Zalo.</p>
+
+      <form class="ls-modal-form" id="lsModalForm">
+        <input type="text" id="lsModalName" placeholder="Họ và tên của bạn *" required>
+        <input type="tel" id="lsModalPhone" placeholder="Số điện thoại / Zalo *" required>
+        <div class="ls-modal-row-2">
+          <select id="lsModalService">
+            <option value="Mi Classic Tự Nhiên (350.000đ)">Mi Classic Tự Nhiên (350.000đ)</option>
+            <option value="Mi Hybrid Thiết Kế (450.000đ)">Mi Hybrid Thiết Kế (450.000đ)</option>
+            <option value="Mi Volume Bồng Bềnh (550.000đ)">Mi Volume Bồng Bềnh (550.000đ)</option>
+            <option value="Uốn Mi Keratin & Phủ Đen (290.000đ)">Uốn Mi Keratin &amp; Phủ Đen (290.000đ)</option>
+          </select>
+          <input type="date" id="lsModalDate" aria-label="Ngày đặt lịch">
+        </div>
+        <textarea id="lsModalNote" rows="2" placeholder="Ghi chú độ cong mong muốn hoặc khung giờ thuận tiện..."></textarea>
+
+        <div class="ls-modal-btns">
+          <button type="submit" class="ls-btn-zalo">Xác Nhận Lịch Qua Zalo</button>
+          <a href="https://t.me/lhoangphuong" target="_blank" rel="noopener" class="ls-btn-tg">Đặt Qua Telegram</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="ls-toast" id="lsToast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+  <script src="../../lang-switcher.js"></script>
+</body>
+</html>

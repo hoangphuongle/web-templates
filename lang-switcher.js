@@ -572,6 +572,14 @@
       border-color: rgba(255, 255, 255, 0.45) !important;
       background: rgba(255, 255, 255, 0.12);
     }
+    @media (min-width: 769px) {
+      .id-nav-link, .ls-nav-link, .pc-nav-link, .ly-nav-link,
+      .sd-nav-link, .sr-nav-link, .lm-nav-link, .bc-nav-link,
+      .jg-nav-link, .fm-nav-link, .tp-nav-link, .rn-nav-link,
+      .mm-nav-link, .ak-nav-link {
+        white-space: nowrap;
+      }
+    }
     @media (max-width: 1220px) {
       html body #hp-bar #hp-mid {
         display: none !important;
@@ -947,12 +955,12 @@
           const btnDesktop = document.createElement('button');
           btnDesktop.type = 'button';
           btnDesktop.className = 'hp-vp-btn active';
-          btnDesktop.innerHTML = '🖥 <span>Desktop</span>';
+          btnDesktop.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg><span>Desktop</span>';
 
           const btnMobile = document.createElement('button');
           btnMobile.type = 'button';
           btnMobile.className = 'hp-vp-btn';
-          btnMobile.innerHTML = '📱 <span>Mobile</span>';
+          btnMobile.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg><span>Mobile</span>';
 
           let backdrop = null;
           let bezel = null;

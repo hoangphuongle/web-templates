@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }
             
-            alert(`🎉 ĐẶT BÀN THÀNH CÔNG!\n\nXin chào ${name},\nPizza King đã nhận yêu cầu đặt bàn cho ${guests} vào lúc ${time} ngày ${dateDisplay}.\nChúng tôi sẽ gọi lại cho bạn qua số điện thoại ${phone} để xác nhận vị trí ngồi đẹp nhất.\n\nCảm ơn Quý khách!`);
+            alert(`ĐẶT BÀN THÀNH CÔNG!\n\nXin chào ${name},\nPizza King đã nhận yêu cầu đặt bàn cho ${guests} vào lúc ${time} ngày ${dateDisplay}.\nChúng tôi sẽ gọi lại cho bạn qua số điện thoại ${phone} để xác nhận vị trí ngồi đẹp nhất.\n\nCảm ơn Quý khách!`);
             closeBookingModal();
             bookingForm.reset();
         });
@@ -99,7 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (storeBtn) {
         storeBtn.addEventListener('click', (e) => {
             e.preventDefault();
-            alert('📍 HỆ THỐNG CỬA HÀNG PIZZA KING:\n\n1. 120 Hai Bà Trưng, Quận 1, TP. HCM\n2. 450 Điện Biên Phủ, Quận Bình Thạnh, TP. HCM\n3. 88 Nguyễn Trãi, Quận 5, TP. HCM\n\nHotline: 0974 100 372 (Miễn phí giao hàng bán kính 5km)');
+            alert('HỆ THỐNG CỬA HÀNG PIZZA KING:\n\n1. 120 Hai Bà Trưng, Quận 1, TP. HCM\n2. 450 Điện Biên Phủ, Quận Bình Thạnh, TP. HCM\n3. 88 Nguyễn Trãi, Quận 5, TP. HCM\n\nHotline: 0974 100 372 (Miễn phí giao hàng bán kính 5km)');
         });
     }
 
@@ -300,7 +300,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const service = document.getElementById('banner-service').value;
             const date = document.getElementById('banner-date').value;
             
-            alert(`🎉 GỬI THÔNG TIN ĐẶT BÀN THÀNH CÔNG!\n\nXin chào ${name},\nPizza King đã nhận yêu cầu đăng ký tư vấn & đặt bàn của bạn tại: "${service}" vào ngày ${date}.\nChúng tôi sẽ liên hệ lại với bạn qua số điện thoại ${phone} trong ít phút nữa để xác nhận chi tiết.\n\nCảm ơn Quý khách!`);
+            alert(`GỬI THÔNG TIN ĐẶT BÀN THÀNH CÔNG!\n\nXin chào ${name},\nPizza King đã nhận yêu cầu đăng ký tư vấn & đặt bàn của bạn tại: "${service}" vào ngày ${date}.\nChúng tôi sẽ liên hệ lại với bạn qua số điện thoại ${phone} trong ít phút nữa để xác nhận chi tiết.\n\nCảm ơn Quý khách!`);
             bannerForm.reset();
         });
     }
@@ -313,7 +313,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const emailInput = footerSubscribeForm.querySelector('.subscribe-input');
             const email = emailInput ? emailInput.value : '';
             
-            alert(`🎉 ĐĂNG KÝ NHẬN TIN THÀNH CÔNG!\n\nCảm ơn bạn đã đăng ký với địa chỉ email: ${email}.\nChúng tôi sẽ gửi các thông tin khuyến mãi hấp dẫn nhất của Pizza King đến hòm thư của bạn.\n\nChúc bạn một ngày tuyệt vời!`);
+            alert(`ĐĂNG KÝ NHẬN TIN THÀNH CÔNG!\n\nCảm ơn bạn đã đăng ký với địa chỉ email: ${email}.\nChúng tôi sẽ gửi các thông tin khuyến mãi hấp dẫn nhất của Pizza King đến hòm thư của bạn.\n\nChúc bạn một ngày tuyệt vời!`);
             footerSubscribeForm.reset();
         });
     }
