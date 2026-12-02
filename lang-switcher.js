@@ -715,39 +715,75 @@
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 20px;
+      overflow: hidden;
     }
     #hp-mobile-frame-backdrop.open {
       display: flex;
     }
     .hp-phone-bezel {
-      width: 395px;
-      height: min(820px, calc(100vh - 86px));
-      background: #000;
-      border-radius: 44px;
+      width: 414px;
+      height: 868px;
+      flex-shrink: 0;
+      background: #0b0d12;
+      border-radius: 54px;
       padding: 12px;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65), 0 0 0 2px rgba(255, 255, 255, 0.14);
+      box-shadow:
+        0 34px 90px rgba(0, 0, 0, 0.72),
+        0 0 0 1.5px rgba(255, 255, 255, 0.16),
+        inset 0 0 0 2px rgba(255, 255, 255, 0.06);
       position: relative;
       display: flex;
       flex-direction: column;
+      transform-origin: center center;
     }
-    .hp-phone-notch {
-      width: 110px;
+    .hp-phone-screen {
+      width: 390px;
+      height: 844px;
+      border-radius: 42px;
+      overflow: hidden;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+    }
+    .hp-phone-status {
+      height: 36px;
+      flex-shrink: 0;
+      background: #ffffff;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      position: relative;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+      user-select: none;
+    }
+    .hp-phone-island {
+      width: 96px;
       height: 22px;
-      background: #000;
-      border-radius: 0 0 14px 14px;
+      background: #000000;
+      border-radius: 999px;
       position: absolute;
-      top: 12px;
       left: 50%;
-      transform: translateX(-50%);
-      z-index: 2;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .hp-phone-status-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      letter-spacing: -0.02em;
     }
     .hp-phone-bezel iframe {
-      width: 100%;
-      height: 100%;
+      width: 390px;
+      flex: 1;
       border: none;
-      border-radius: 32px;
       background: #fff;
+      display: block;
     }
   `;
         document.head.appendChild(style);
@@ -919,6 +955,15 @@
           btnMobile.innerHTML = '📱 <span>Mobile</span>';
 
           let backdrop = null;
+          let bezel = null;
+
+          function fitPhoneBezel() {
+            if (!bezel) return;
+            const availH = Math.max(380, window.innerHeight - 84);
+            const availW = Math.max(240, window.innerWidth - 40);
+            const scale = Math.min(1, availH / 868, availW / 414);
+            bezel.style.transform = `scale(${scale.toFixed(4)})`;
+          }
 
           btnDesktop.addEventListener('click', () => {
             btnDesktop.classList.add('active');
@@ -937,15 +982,24 @@
               url.searchParams.set('hp_embed', '1');
               backdrop.innerHTML = `
           <div class="hp-phone-bezel">
-            <div class="hp-phone-notch"></div>
-            <iframe src="${url.toString()}" title="Mobile Preview"></iframe>
+            <div class="hp-phone-screen">
+              <div class="hp-phone-status" aria-hidden="true">
+                <span>9:41</span>
+                <span class="hp-phone-island"></span>
+                <span class="hp-phone-status-right">5G · 100%</span>
+              </div>
+              <iframe src="${url.toString()}" title="Mobile Preview"></iframe>
+            </div>
           </div>
         `;
+              bezel = backdrop.querySelector('.hp-phone-bezel');
               backdrop.addEventListener('click', (e) => {
                 if (e.target === backdrop) btnDesktop.click();
               });
+              window.addEventListener('resize', fitPhoneBezel);
               document.body.appendChild(backdrop);
             }
+            fitPhoneBezel();
             backdrop.classList.add('open');
             document.body.style.overflow = 'hidden';
           });
